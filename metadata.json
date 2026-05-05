@@ -1,0 +1,6 @@
+{
+  "name": "CleanDraft AI",
+  "description": "Professional AI-powered watermark removal tool for content creators. High-fidelity inpainting with smart asset protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["image_processing", "generative_ai"]
+}
